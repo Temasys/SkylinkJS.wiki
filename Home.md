@@ -1,3 +1,3 @@
 Hey there,
 
-thanks for checking out SkywayJS. Please find our documentation at https://temasys.atlassian.net/wiki/display/TPD/Introducing+SkywayJS
+thanks for checking out SkylinkJS. Please find our documentation at http://skylink.io/web/
